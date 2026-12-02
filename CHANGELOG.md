@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/AqueGen/DBM-VPUkrainianTTS/compare/v1.5.0...v1.5.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **toc:** support 12.1.7 (interface 120107) ([#23](https://github.com/AqueGen/DBM-VPUkrainianTTS/issues/23)) ([19c3a41](https://github.com/AqueGen/DBM-VPUkrainianTTS/commit/19c3a412e4f6f6e56586e046be441c2d596386b4))
+
 ## [1.5.0](https://github.com/AqueGen/DBM-VPUkrainianTTS/compare/v1.4.2...v1.5.0) (2026-10-30)
 
 
