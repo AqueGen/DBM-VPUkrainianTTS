@@ -19,7 +19,7 @@
 ## X-DBM-Voice-Name: Ukrainian Female (Polina)
 ## X-DBM-Voice-Name-ruRU: Украинский женский (Polina)
 ## X-DBM-Voice-ShortName: UkrainianTTS
-## X-DBM-Voice-Version: 20
+## X-DBM-Voice-Version: 21
 ## X-DBM-Voice-HasCount: 1
 ## X-DBM-Voice-MidnightCompat: 1
 ## SavedVariables: DBMVPUkrainianTTSDB

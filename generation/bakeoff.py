@@ -142,7 +142,7 @@ for _name, _voice in LIBRARY_VOICES.items():
 # "Продовжуй", so those stay plain text.
 ELEVEN_SPOKEN = {
     "на тобі": "/na toˈbʲi/",
-    "колія": "/ˈkɔlija/", "колії": "/ˈkɔliji/", "кристал": "/krɪsˈtɑl/",
+    "колія": "/ˈkɔlija/", "колії": "/ˈkɔliji/", "кристал": "/krɪsˈtɑl/", "кристала": "/krɪsˈtɑlɑ/",
     # the owner wants the English acronym; "де-пе-ес" is the Azure spelling and m-alex spells it out
     "де-пе-ес": "DPS",
 }

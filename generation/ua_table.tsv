@@ -63,6 +63,7 @@ breakvine	break vine	Розірви лозу
 breathsoon	Breath incoming	Скоро подих
 bringlighttomob	bring light to mob	Неси світло до ворога
 bringlighttoshadow	bring light to shadows	Неси світло до тіней
+cannonsactive	cannons active	Гармати активні
 carefly	knocking back	Відкидання
 catchballs	catch balls	Лови кулі
 center	center	Центр
@@ -87,6 +88,7 @@ colorchangesoon	color switch soon	Скоро зміна кольору
 com_go	GO GO GO	Вперед, вперед, вперед!
 crowdcontrol	crowd control	Контролюй
 crusher	Crusher	Трощитель
+crystalyou	crystal on you	Кристал на тобі
 curseyou	curse on you	Прокляття на тобі
 darknessyou	darkness on you	Темрява на тобі
 dawncrystal	dawn crystal	Кристал світанку
@@ -251,6 +253,7 @@ movetimebubble	Move to time bubble	Іди в бульбашку часу
 movetoarrow	move to arrow	Іди до стріли
 movetobeam	move to beam	Іди до променя
 movetoboss	move to boss	Іди до боса
+movetocrystal	move to crystal	Іди до кристала
 movetoegg	move to egg	Іди до яйця
 movetofire	move to fire	Іди до вогню
 movetoflamethrower	move to flamethrower	Іди до вогнемета
@@ -264,6 +267,7 @@ movetopool	Move to Pool	Іди до калюжі
 movetostatue	move to statue	Іди до статуї
 movetotank	move to tank	Іди до танка
 movetotendrils	move to tendrils	Іди до щупалець
+movetovoid	move to void	Іди до порожнечі
 movetoweb	move to web	Іди до павутиння
 movetoyelloworb	move to yellow orb	Іди до жовтої сфери
 mpurple	move to purple	Іди на фіолетовий
@@ -348,6 +352,7 @@ specialsoon	special coming	Скоро спецатака
 speedup	speed up	Прискорся
 speedyou	speed on you	Прискорення на тобі
 stackhigh	stack high	Багато стаків
+staggeredkicks	staggered kicks	Збивайте по черзі
 stepring	step into the circles	Стань у кільця
 stilldanger	danger danger	Небезпека, небезпека
 stompsoon	quake soon	Скоро струс
