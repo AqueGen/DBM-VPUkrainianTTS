@@ -16,7 +16,7 @@
 ## X-DBM-Voice-Name: Ukrainian Male (Evgeniy)
 ## X-DBM-Voice-Name-ruRU: Украинский мужской (Evgeniy)
 ## X-DBM-Voice-ShortName: UkrainianEvgeniy
-## X-DBM-Voice-Version: 20
+## X-DBM-Voice-Version: 21
 ## X-DBM-Voice-HasCount: 1
 ## X-DBM-Voice-MidnightCompat: 1
 
