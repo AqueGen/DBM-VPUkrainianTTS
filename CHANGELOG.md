@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/AqueGen/DBM-VPUkrainianTTS/compare/v1.5.1...v1.6.0) (2026-12-27)
+
+
+### Features
+
+* voice lines for DBM voice pack version 21 ([#26](https://github.com/AqueGen/DBM-VPUkrainianTTS/issues/26)) ([f40c930](https://github.com/AqueGen/DBM-VPUkrainianTTS/commit/f40c930c292a85b2bde38ac76a9b7e9a8193a01a))
+
 ## [1.5.1](https://github.com/AqueGen/DBM-VPUkrainianTTS/compare/v1.5.0...v1.5.1) (2026-12-02)
 
 
